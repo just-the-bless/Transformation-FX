@@ -1,0 +1,17 @@
+{
+  "name": "transformation-fx",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@owlbear-rodeo/sdk": "latest"
+  },
+  "devDependencies": {
+    "vite": "latest"
+  }
+}

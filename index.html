@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transformation FX</title>
+  </head>
+  <body>
+    <main id="app">
+      <header class="header">
+        <div class="eyebrow">OWLBEAR RODEO EXTENSION</div>
+        <h1>Transformation FX</h1>
+        <p class="subtle">Biblioteca de transformações da cena atual.</p>
+      </header>
+
+      <section id="connection" class="notice">Conectando ao Owlbear Rodeo…</section>
+
+      <section id="gmPanel" hidden>
+        <section class="panel">
+          <div class="section-heading">
+            <h2>Criar transformação</h2>
+            <span class="tag">GM</span>
+          </div>
+
+          <label for="transformationName">Nome</label>
+          <input id="transformationName" type="text" maxlength="50"
+                 placeholder="Ex.: Forma Dracônica" />
+
+          <div class="asset-row">
+            <div>
+              <strong>Token alternativo</strong>
+              <p id="tokenAssetName" class="subtle small">Nenhuma imagem selecionada</p>
+            </div>
+            <button id="chooseToken" class="secondary">Escolher token</button>
+          </div>
+
+          <div class="asset-row">
+            <div>
+              <strong>Efeito animado</strong>
+              <p id="effectAssetName" class="subtle small">Nenhum GIF selecionado</p>
+            </div>
+            <button id="chooseEffect" class="secondary">Escolher GIF</button>
+          </div>
+
+          <p class="hint">
+            Selecione imagens já existentes na biblioteca do Owlbear.
+            Para o efeito, use um GIF animado com transparência, se possível.
+          </p>
+
+          <button id="saveTransformation" class="primary">Salvar na biblioteca da cena</button>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <h2>Biblioteca desta cena</h2>
+            <span id="libraryCount" class="tag">0</span>
+          </div>
+          <div id="libraryList" class="library-list">
+            <p class="subtle small">Nenhuma transformação cadastrada.</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <h2>Vincular ao token selecionado</h2>
+          </div>
+          <p id="selectionInfo" class="subtle small">Selecione um ou mais tokens no mapa.</p>
+          <div id="assignList" class="assign-list"></div>
+          <button id="assignTransformations" class="primary">Salvar vínculo nos tokens</button>
+          <p class="hint">
+            Cada token guarda seus próprios vínculos. Se ele for excluído,
+            a configuração individual desaparece junto com ele.
+          </p>
+        </section>
+      </section>
+
+      <section id="playerPanel" hidden class="panel">
+        <h2>Como usar</h2>
+        <p>Selecione um token configurado, clique com o botão direito e escolha
+          o nome da transformação. Para voltar, escolha “Reverter: nome”.</p>
+        <p class="hint">A biblioteca e os vínculos são sincronizados pela cena do Owlbear.</p>
+      </section>
+
+      <footer id="status" class="status">Aguardando conexão…</footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
